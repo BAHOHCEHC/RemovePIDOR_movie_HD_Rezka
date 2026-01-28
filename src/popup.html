@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Content Filter Settings</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      padding: 10px;
+      margin: 0;
+      width: 180px;
+    }
+    label {
+      display: block;
+      margin: 5px 0;
+    }
+    button {
+      margin-top: 10px;
+      padding: 5px 10px;
+    }
+  </style>
+</head>
+<body>
+  <h2>Видалити к хуям</h2>
+  <form id="filterForm">
+    <label><input type="checkbox" name="country" value="Россия" checked> Россия</label>
+    <label><input type="checkbox" name="country" value="Кыргызстан"> Кыргызстан</label>
+    <label><input type="checkbox" name="country" value="Казахстан"> Казахстан</label>
+    <label><input type="checkbox" name="country" value="Беларусь" checked> Беларусь</label>
+    <label><input type="checkbox" name="country" value="СССР" checked> СССР</label>
+    <button type="button" id="saveButton">Нахуй</button>
+  </form>
+</body>
+<script src="popup.js"></script>
+</html>
