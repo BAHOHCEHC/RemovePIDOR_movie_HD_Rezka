@@ -175,18 +175,9 @@ if (window.location.hostname.includes("новий-сайт")) {
 4. Push до гілки (`git push origin feature/AmazingFeature`)
 5. Відкрийте Pull Request
 
-## 📝 Ліцензія
-
-Цей проект розповсюджується під ліцензією MIT. Дивіться файл `LICENSE` для деталей.
-
 ## 👨‍💻 Автор
 
 **BAHOHCEHC**
-
-## 🙏 Подяки
-
-- Chrome Extensions API Documentation
-- Спільноті розробників Chrome Extensions
 
 ## 📞 Підтримка
 
